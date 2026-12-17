@@ -1,0 +1,68 @@
+body {
+  margin: 7px;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, inherit;
+  background-color: #101820;
+  color: #f5f7fa;
+}
+
+.welcome-panel {
+  width: 90%;
+  max-width: 800px;
+  min-height: 500px;
+  display: grid;
+  gap: 2rem;
+  background-color: #1b2733;
+  border: 1px solid #324456;
+  border-radius: 1rem;
+}
+
+.welcome-header {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.accent {
+  color: crimson;
+  font-size: clamp(3rem, 3vw, 3rem);
+  font-style: bolder;
+  font-weight: 900;
+}
+
+.description {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.5;
+  margin: 0.75rem  1rem;
+  display: flex;
+  justify-content: left;
+  align-items: baseline;
+}
+
+.subtitle {
+  font-size: clamp(1.25rem, 1vw, 1.25rem);
+  font-weight: 900;
+  font-style: bolder;
+  text-align: center;
+   color: crimson;
+} 
+
+.button {
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  font-Weight: 650;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  background-color: #324456;
+  color: crimson;
+  justify-self: center;
+  border-radius: 0.5rem;
+  border: 1.7px solid crimson;
+  margin: 0.75rem 1rem;
+  cursor: pointer;
+}   
